@@ -2,7 +2,7 @@
 
 ## Schlüsselpartner
 - Lieferanten(Sensor)
-- Cloud provider
+- Cloud Provider
 - Technikpartner
 
 ## Schlüsselaktivitäten
@@ -14,7 +14,7 @@
 ## Schlüsselressourcen
 - Software
 - Sensoren
-- Cloudinfrastruktur
+- Cloud Infrastruktur
 - Personal
 
 ## Wertversprechen
