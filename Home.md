@@ -15,10 +15,10 @@ We are building a sensor-based office space management tool that provides compan
 ## Team Members
 | Name | Role |
 |------------|-----------------|
-| David Schlaffer| Software Development |
 | Adrian Rinkl | Product Manager |
-| Lea Schellbach | Business Strategy |
+| David Schlaffer| Software Development |
 | Isabel Frickenstein | Business Strategy |
+| Lea Schellbach | Business Strategy |
 | Thomas Leonhardt | Business Development |
 
 ---
