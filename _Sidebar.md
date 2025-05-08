@@ -28,7 +28,7 @@
 ## Prototype
 - [How to Run](https://github.com/dschlaffer/Spacelytics/wiki/How-To-Run)
 - [Story Board](https://github.com/dschlaffer/Spacelytics/wiki/Story-Board)
-- [Story Board](https://github.com/dschlaffer/Spacelytics/wiki/Wireframe)
+- [Concept](https://github.com/dschlaffer/Spacelytics/wiki/Concept)
 - [Initial Development](https://github.com/dschlaffer/Spacelytics/wiki/Initial-Development)
 - [User Feedback](https://github.com/dschlaffer/Spacelytics/wiki/User-Feedback)
 - [Tech Stack](https://github.com/dschlaffer/Spacelytics/wiki/Tech-Stack)
