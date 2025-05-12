@@ -1,5 +1,4 @@
-# Spacelytics
-
+## Spacelytics
 ## Team Members
 
 - Adrian Rinkl
