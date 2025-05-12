@@ -1,5 +1,5 @@
 ## Spacelytics
-## Team Members
+**Team Members**:
 
 - Adrian Rinkl
 - David Schlaffer
