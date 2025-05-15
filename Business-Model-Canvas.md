@@ -2,7 +2,7 @@
 
 ## Schlüsselpartner
 - Sensoranbieter (Sensor: Amara FF2 / EMS2) 
-- Cloud Provider 
+- Cloudanbieter () 
 
 ## Schlüsselaktivitäten
 - Aufbau und Wartung der Plattform
