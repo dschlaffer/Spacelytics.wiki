@@ -1,51 +1,56 @@
 # Business Model Canvas
 
 ## Schlüsselpartner
-- Sensoranbieter (Sensor: Amara FF2 / EMS2) 
-- Cloudanbieter () 
+- Sensoranbieter 
+- Cloudanbieter 
+- Logistikdienstleister 
 
 ## Schlüsselaktivitäten
-- Aufbau und Wartung der Plattform 
+- Softwareentwicklung & - wartung
+- Sensorbeschaffung & Logistik
 - Kundensupport
-- Sensorbeschaffung 
-- Produktkoniguration für den Kunden
-- Sales und Marketing
+- Marketing & Vertrieb
+- Qualitätssicherung der Sensoren
 
 ## Schlüsselressourcen
-- Software
-- Sensoren
-- Cloud Infrastruktur
-- Personal
+- Software (Tool)
+- Hardware (Sensoren)
+- Personal (Entwicklungsteam, Support Team, Vertrieb)
+- Sensor- und Buchungsdaten
 
 ## Wertversprechen
-- Insights über Flächennutzung
-- Einfache Tisch- und Raumbuchung
-- Datenbasierte Entscheidungsgrundlage
+- Transparenz in der Raumnutzung
+- Niedrige Einstiegshürden
+- Einfachheit: Intuitive Benutzeroberfläche
+- Datenbasierte Entscheidungsgrundlage für die Erhöhung oder Reduzierung von Flächen
 
 ## Kundenbeziehung
 - Support/Helpcenter
 - Messen
 - Fachforen/Kongresse
 
-## Einnahmequellen
-- Lizenzgebühr für Plattformnutzung
-- Leasing von Sensoren
-- Strategische Partnerschaften mit Sensorherstellern
-- Servicegebühr für Aufbau der Infrastrukur
-
 ## Kanäle
 - Direktvertrieb
 - Messeverkäufe
-- Partnerschaften mit (Innen-)Architekturbüros
+- Partnerschaften (Sensoranbieter)
 
 ## Kundensegmente
-- Unternehmen mit großen Büros und/oder mehreren Standorten
-- Co-Working Spaces
+- Kleine und mittelgroße Unternehmen (KMUs)
+- Co-Working Spaces / Unternehmen mit Hybrid- und Remote-Work
 - Facility Manager
 - Corporate Real Estate Management Provider
 
 ## Kostenstruktur
-- Personal
-- Hardware (Sensoren)
-- Server-Infrastruktur
-- Vertrieb & Marketing
+Fixkosten:
+- Personal (Entwicklung, Support, Vertrieb)
+- Kosten für Cloudnutzung
+
+Variable Kosten:
+- Sensorkosten (an Nachfrage geküpft)
+- Versandkosten der Sensorik
+
+## Einnahmequellen
+- Lizenzgebühr für Plattformnutzung (gestaffelt nach Nutzerkontingent)
+- Leasing von Sensoren
+- Strategische Partnerschaften mit Sensorherstellern
+- Servicegebühr für Aufbau der Infrastruktur
