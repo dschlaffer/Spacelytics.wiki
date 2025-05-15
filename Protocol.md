@@ -13,7 +13,7 @@
 
 ## Meeting 15.05
 
-**Definition unseres USPs:**
+**Definition USP:**
 * Eintrittsbarrieren in die Nutzung eines detaillierten Analysesystem minimieren 
 * Software ist sehr einfach bedienbar (Räume werden per Drag and Drop durch den Kunden hinzugefügt) 
 * Kunde erhält ein fertiges vorkonfiguriertes Sensorenset und Zugang zum Tool
