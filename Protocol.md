@@ -17,7 +17,7 @@
 * Eintrittsbarrieren in die Nutzung eines detaillierten Analysesystem minimieren 
 * Software ist sehr einfach bedienbar (Räume werden per Drag and Drop durch den Kunden hinzugefügt) 
 * Kunde erhält ein fertiges vorkonfiguriertes Sensorenset und Zugang zum Tool
-* Installation erfolgt durch den Kunden 
+* Installation des Sensoren und Hinzufügen im System erfolgt durch den Kunden 
 
 **Pricing**
 * Kosten für Sensorset (Anzahl der Sensoren * Sensorpreis) 
