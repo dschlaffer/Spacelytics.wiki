@@ -5,9 +5,10 @@
 - Cloudanbieter () 
 
 ## Schlüsselaktivitäten
-- Aufbau und Wartung der Plattform
+- Aufbau und Wartung der Plattform 
 - Kundensupport
-- Installation der Sensoren
+- Sensorbeschaffung 
+- Produktkoniguration für den Kunden
 - Sales und Marketing
 
 ## Schlüsselressourcen
