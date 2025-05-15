@@ -1,9 +1,8 @@
 # Business Model Canvas
 
 ## Schlüsselpartner
-- Lieferanten(Sensor)
-- Cloud Provider
-- Technikpartner
+- Sensoranbieter (Sensor: Amara FF2 / EMS2) 
+- Cloud Provider 
 
 ## Schlüsselaktivitäten
 - Aufbau und Wartung der Plattform
